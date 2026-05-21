@@ -1,0 +1,21 @@
+[submodule "Simple_AI_bot"]
+	path = Simple_AI_bot
+	url = https://github.com/Milsonyujiaoki/Simple_AI_bot.git
+[submodule "Pipefy---QTAX"]
+	path = Pipefy---QTAX
+	url = git@github.com:Milsonyujiaoki/Pipefy---QTAX.git
+[submodule "CSG-IRPF---Beta"]
+	path = CSG-IRPF---Beta
+	url = git@github.com:Milsonyujiaoki/CSG-IRPF---Beta.git
+[submodule "Omie_pipeline"]
+	path = Omie_pipeline
+	url = git@github.com:Milsonyujiaoki/Omie_pipeline.git
+[submodule "Dominio_notas"]
+	path = Dominio_notas
+	url = git@github.com:Milsonyujiaoki/Dominio_notas.git
+[submodule "service-now-dashboard-v0"]
+	path = service-now-dashboard-v0
+	url = git@github.com:Milsonyujiaoki/service-now-dashboard-v0.git
+[submodule "servicenow-dashboard-v0-B"]
+	path = servicenow-dashboard-v0-B
+	url = git@github.com:Milsonyujiaoki/servicenow-dashboard-v0-B.git
